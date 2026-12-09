@@ -1,20 +1,20 @@
 {
-  "name": "sqlfluffrs",
-  "package": "sqlfluffrs",
-  "version": "1.0.0",
-  "title": "مكتبة sqlfluffrs — مكتبة sqlfluffrs للغة APL للغة APL",
-  "description": "مكتبة sqlfluffrs للغة APL. كلمات عربية للغة APL تلف حزمة sqlfluffrs.",
-  "entry": "sqlfluffrs_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "sqlfluffrs"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "sqlfluffrs"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-sqlfluffrs"
+ "name": "sqlfluffrs",
+ "package": "sqlfluffrs",
+ "version": "1.0.0",
+ "title": "مكتبة sqlfluffrs للغة APL",
+ "description": "مكتبة sqlfluffrs للغة APL. كلمات عربية للغة APL تلف حزمة sqlfluffrs.",
+ "entry": "sqlfluffrs_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "sqlfluffrs"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "sqlfluffrs"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-sqlfluffrs"
 }
